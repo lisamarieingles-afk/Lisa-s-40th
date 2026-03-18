@@ -1,0 +1,22 @@
+packages:
+  "react-countdown": "For the birthday countdown timer on the home page"
+  "canvas-confetti": "For celebration effects upon RSVP submission"
+  "@types/canvas-confetti": "Types for canvas-confetti"
+  "react-hook-form": "For robust form state management"
+  "@hookform/resolvers": "For Zod schema validation in forms"
+  "zod": "For form validation schemas"
+  "framer-motion": "For 80s retro animations and page transitions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for resolving Tailwind class conflicts"
+
+images:
+  - path: "artifacts/lisa-birthday/public/images/disco-ball.png"
+    description: "A shiny, glittering 80s retro disco ball reflecting neon pink and blue lights on a transparent or dark background"
+    aspect_ratio: "1:1"
+  - path: "artifacts/lisa-birthday/public/images/synthwave-sun.png"
+    description: "A retro-futuristic synthwave glowing wireframe sun sinking into a neon grid horizon, 1980s aesthetic"
+    aspect_ratio: "16:9"
+
+notes:
+  - using generated hooks from @workspace/api-client-react
+  - relying on provided /invitation.png asset for the hero image
